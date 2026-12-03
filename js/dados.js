@@ -38,7 +38,7 @@ window.DADOS = {
       pt: "Pesquiso detecção de intrusões com IA explicável no XAIID e faço jogos e ferramentas de IA para as escolas públicas de Alegrete no GamificaPampa.",
       en: "I research intrusion detection with explainable AI in XAIID, and I make games and AI tools for the public schools of Alegrete, Brazil, at GamificaPampa.",
     },
-    detalhes: [{ pt: "Ciência da Computação", en: "Computer Science" }, "UNIPAMPA", "AI Horizon Labs"],
+    detalhes: [{ pt: "Engenharia de Software", en: "Software Engineering" }, "UNIPAMPA", "AI Horizon Labs"],
     // Telas de verdade do meu trabalho, em leque atrás da foto (até 4). Cada uma leva ao projeto.
     telas: [
       { titulo: "GamificaPampa", imagem: "img/gp/hub.webp", url: { pt: "projetos/gamificapampa/", en: "en/projects/gamificapampa/" } },
@@ -112,8 +112,8 @@ window.DADOS = {
   // "Sobre": um parágrafo por item. O primeiro aparece com mais destaque.
   sobre: [
     {
-      pt: "Estudo Ciência da Computação na UNIPAMPA, em Alegrete, e a maior parte do meu tempo vai para o GamificaPampa: faço os jogos que as crianças abrem pelo celular na sala de aula e as ferramentas que ajudam professores de escolas públicas a criar materiais com IA.",
-      en: "I study Computer Science at UNIPAMPA, in Alegrete, Brazil, and most of my time goes to GamificaPampa: I make the games kids open on their phones in class and the tools that help public-school teachers create materials with AI.",
+      pt: "Estudo Engenharia de Software na UNIPAMPA, em Alegrete, e a maior parte do meu tempo vai para o GamificaPampa: faço os jogos que as crianças abrem pelo celular na sala de aula e as ferramentas que ajudam professores de escolas públicas a criar materiais com IA.",
+      en: "I study Software Engineering at UNIPAMPA, in Alegrete, Brazil, and most of my time goes to GamificaPampa: I make the games kids open on their phones in class and the tools that help public-school teachers create materials with AI.",
     },
     {
       pt: "Também sou bolsista de pesquisa no XAIID, projeto da UNIPAMPA coordenado pelo professor Silvio E. Quincozes: uso aprendizado de máquina para detectar ataques em sistemas ciber-físicos e IA explicável para entender por que o modelo decidiu cada coisa. Faço parte do AI Horizon Labs, o laboratório de inteligência artificial e engenharia de software da universidade. Aprendo melhor testando e colocando a mão na massa.",
@@ -360,8 +360,9 @@ window.DADOS = {
     {
       de: 2026,
       ate: "andamento",
-      titulo: { pt: "Bacharelado em Ciência da Computação", en: "B.Sc. in Computer Science" },
+      titulo: { pt: "Bacharelado em Engenharia de Software", en: "B.Sc. in Software Engineering" },
       instituicao: "UNIPAMPA",
+      detalhe: { pt: "Comecei em Ciência da Computação e mudei para Engenharia de Software.", en: "I started in Computer Science and switched to Software Engineering." },
     },
     {
       de: 2023,
