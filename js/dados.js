@@ -33,7 +33,6 @@ window.DADOS = {
   estilo: "marinho",
 
   topo: {
-    chamada: { pt: "IA que se explica, na pesquisa e na escola", en: "AI that explains itself, in research and in school" },
     frase: {
       pt: "Pesquiso detecção de intrusões com IA explicável no XAIID e faço jogos e ferramentas de IA para as escolas públicas de Alegrete no GamificaPampa.",
       en: "I research intrusion detection with explainable AI in XAIID, and I make games and AI tools for the public schools of Alegrete, Brazil, at GamificaPampa.",

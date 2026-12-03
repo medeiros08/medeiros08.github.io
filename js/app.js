@@ -1221,7 +1221,7 @@
     return `
       <header>
         <h1>${esc(D.nomeCompleto || nomeCompleto())}</h1>
-        <p class="cv-frase">${esc(simples(D.topo?.chamada))}. ${esc(simples(D.topo?.frase))}</p>
+        <p class="cv-frase">${esc([simples(D.topo?.chamada), simples(D.topo?.frase)].filter(Boolean).join(". "))}</p>
         <ul class="cv-contato">${[...emails, ...links, D.contato?.cidade ? `<li>${esc(t(D.contato.cidade))}</li>` : ""].join("")}</ul>
       </header>
       ${bloco(c.sobre, (D.sobre || []).slice(0, 2).map((p) => `<p>${rico(t(p))}</p>`).join(""))}
